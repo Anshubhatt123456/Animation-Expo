@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connect — Animation Expo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="connectionstyle.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="nav-wrap">
+            <a href="home.html" class="logo">Animation<span>Expo</span></a>
+            <nav class="nav-links">
+                <a href="home.html">Home</a>
+                <a href="course.html">Courses</a>
+                <a href="connection.html" class="active">Connect</a>
+                <a href="about.html">About</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <p class="eyebrow">Connect</p>
+            <h1>Your next frame starts with a conversation.</h1>
+            <p class="page-sub">Whether you're a student ready to apply, a professional who wants to mentor, or a studio looking for new talent — this is where you reach us.</p>
+        </section>
+
+        <section class="connect-grid">
+            <article class="connect-card">
+                <span class="frame-tag">FOR STUDENTS</span>
+                <h3>Apply for a course</h3>
+                <p>Tell us which discipline interests you and where you're based — no experience or portfolio needed to start.</p>
+            </article>
+            <article class="connect-card">
+                <span class="frame-tag">FOR PROFESSIONALS</span>
+                <h3>Become a mentor</h3>
+                <p>Working animators, VFX artists and editors help run workshops and review student work throughout the program.</p>
+            </article>
+            <article class="connect-card">
+                <span class="frame-tag">FOR STUDIOS</span>
+                <h3>Hire from the program</h3>
+                <p>Partner studios get early access to graduating students, portfolio reviews, and internship placement support.</p>
+            </article>
+        </section>
+
+        <section class="form-section">
+            <div class="form-intro">
+                <p class="eyebrow">Get in touch</p>
+                <h2>Send us a message</h2>
+                <p class="page-sub" style="text-align:left; margin:0;">Fill in the form and our team will reply within a few working days.</p>
+
+                <div class="contact-block">
+                    <h3>Reach us directly</h3>
+                    <p>Email: <a href="mailto:hello@animationexpo.org.np">hello@animationexpo.org.np</a></p>
+                    <p>Phone: +977&nbsp;1&nbsp;4XXXXXX</p>
+                    <p>Based in Kathmandu · working with students nationwide</p>
+                </div>
+
+                <div class="social-block">
+                    <h3>Follow along</h3>
+                    <div class="social-links">
+                        <a href="#">Facebook</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">YouTube</a>
+                        <a href="#">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+
+            <form class="connect-form" action="#" method="post">
+                <label for="name">Full name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required>
+
+                <label for="email">Email address</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+                <label for="role">I am a</label>
+                <select id="role" name="role" required>
+                    <option value="" disabled selected>Select one</option>
+                    <option value="student">Student applying for a course</option>
+                    <option value="mentor">Professional wanting to mentor</option>
+                    <option value="studio">Studio or partner organization</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <label for="discipline">Discipline of interest</label>
+                <select id="discipline" name="discipline">
+                    <option value="" disabled selected>Select one</option>
+                    <option value="2d">2D Animation</option>
+                    <option value="3d">3D Animation</option>
+                    <option value="vfx">VFX</option>
+                    <option value="editing">Video Editing</option>
+                    <option value="na">Not applicable</option>
+                </select>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Tell us a bit about yourself and what you're hoping to do" required></textarea>
+
+                <button type="submit" class="btn btn-primary">Send message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-wrap">
+            <div class="footer-brand">
+                <span class="logo">Animation<span>Expo</span></span>
+                <p>Frame by frame, we're building Nepal's animation industry.</p>
+            </div>
+            <nav class="footer-links">
+                <a href="home.html">Home</a>
+                <a href="course.html">Courses</a>
+                <a href="connection.html">Connect</a>
+                <a href="about.html">About</a>
+            </nav>
+        </div>
+        <p class="footer-note">© 2026 Animation Expo · A nonprofit for animation education in Nepal</p>
+    </footer>
+
+</body>
+</html>
